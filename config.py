@@ -1,0 +1,5 @@
+DB_NAME = "phonebook_db"
+DB_USER = "postgres"
+DB_PASSWORD = "arsene_456"
+DB_HOST = "localhost"
+DB_PORT = "5432"
